@@ -137,16 +137,11 @@ def _precos_meta(texto: str) -> list[float]:
 def _precos_amazon(texto: str) -> list[float]:
     """Só o preço principal. A página da Amazon tem dezenas de outros preços
     (outros produtos em carrossel, outros vendedores), e eles podem ser menores."""
-    padrao = r'class="a-offscreen">\s*R\$(?:&nbsp;|\s)*([\d.,]+)'
-    for ancora in ('id="corePriceDisplay_desktop_feature_div"', 'id="corePrice_feature_div"',
-                   'id="apex_offerDisplay_desktop"', 'id="apex_desktop"'):
-        i = texto.find(ancora)
-        if i >= 0:
-            m = re.search(padrao, texto[i:i + 10000])
-            if m and para_numero(m.group(1)):
-                return [para_numero(m.group(1))]
-    m = re.search(padrao, texto)  # sem o bloco conhecido: o primeiro preço da página é o do produto
-    return [para_numero(m.group(1))] if m and para_numero(m.group(1)) else []
+    # O preço a pagar vem marcado com "priceToPay". O preço riscado ("De:") e os de outros produtos, não.
+    for m in re.finditer(r'class="[^"]*(?:apex-pricetopay-value|priceToPay)[^"]*"[^>]*>\s*<span class="a-offscreen">\s*R\$(?:&nbsp;|\s)*([\d.,]+)', texto):
+        if para_numero(m.group(1)):
+            return [para_numero(m.group(1))]
+    return []  # sem preço a pagar marcado: a página não está vendendo o produto (esta_esgotado detecta)
 
 
 def _precos_json_embutido(texto: str) -> list[float]:
