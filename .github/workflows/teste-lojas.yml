@@ -1,0 +1,23 @@
+name: Testar lojas
+on:
+  push:
+    branches: [teste-lojas]
+    paths: [teste/links.txt, teste/testar_lojas.py, .github/workflows/teste-lojas.yml]
+permissions:
+  contents: write
+jobs:
+  testar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install requests curl_cffi
+      - run: python teste/testar_lojas.py
+      - run: |
+          git config user.name "monitor-de-precos"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add teste/resultado.txt
+          git commit -m "Resultado do teste de lojas" && git push

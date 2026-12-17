@@ -1,0 +1,14 @@
+Nitro|Amazon|16GB Core 5 210H RTX 5050 Win (50ZU)|https://www.amazon.com.br/Acer-Nitro-ANV16-I31-50ZU-Notebook-Gamer/dp/B0HGSCTS1W
+Nitro|Amazon|16GB Core 5 210H RTX 5050 Linux (56YV)|https://www.amazon.com.br/Acer-Notebook-ANV16-I31-56YV-NVIDIA-GeForce/dp/B0HP3VN4NW
+Nitro|Fast Shop|8GB Core 5 210H RTX 5050 (59MF)|https://site.fastshop.com.br/notebook-gamer-acer-nitro-v16-anv16-i31-59mf-intel%C2%AE-core%E2%84%A2-5-210h-8gb-ram-512gb-ssd-rtx5050-windows-11-home-16--192163/p?skuId=202643
+Nitro|Fast Shop|16GB Core 5 210H RTX 5050 (50ZU)|https://site.fastshop.com.br/notebook-gamer-acer-nitro-v16-anv16-i31-50zu-intel%C2%AE-core%E2%84%A2-5-210h-16gb-ram-512gb-ssd-rtx5050-windows-11-home-16--192174/p?skuId=202654
+Nitro|Loja Acer|16GB Core 5 210H RTX 5050 (50ZU)|https://br-store.acer.com/notebook-acer-anv16-i31-50zu--c5210h--16gb--512gb-ssd--rtx-5050--wnhpsl64bvca--black--lcd-16-nh-u7jal-003/p
+TUF|Magalu|16GB i7-14650HX RTX 5050 Win (RV016W)|https://www.magazineluiza.com.br/notebook-asus-tuf-gaming-f16-fx608jhr-nvidia-rtx-5050-intel-core-i7-14650hx-16gb-ram-512gb-ssd-windows-11-tela-16-165hz-nivel-ips-cinza-rv016w/p/afc25k89j8/in/ntbg/
+TUF|Magalu|16GB Core 5 210H RTX 4050 Win (RL053W)|https://www.magazineluiza.com.br/notebook-asus-tuf-gaming-f16-fx607vu-rtx4050-intel-core-5-210h-16gb-ram-512gb-ssd-windows-11-tela-nivel-ips-16-led-144hz-gray-rl053w/p/bb23b5k163/in/ntbg/
+TUF|Magalu|16GB i7-13620H RTX 4050 Win (RL007W)|https://www.magazineluiza.com.br/notebook-gamer-asus-tuf-gaming-f16-intel-core-i7-512gb-ssd-16gb-ram-16-full-hd-ips-nvidia-rtx-4050-6gb-windows-11-fx607vu-rl007w/p/240130400/in/nass/
+TUF|Amazon|16GB i7-14650HX RTX 5050 Win (RV016W)|https://www.amazon.com.br/Notebook-ASUS-FX608JHR-14650HX-Windows/dp/B0FM1F4C6C
+TUF|Loja Asus|8GB i7-14650HX RTX 5050 Linux (RV019)|https://br.store.asus.com/notebook-asus-tuf-gaming-f16-fx608jhr-rv019-jaeger-gray-nac.html
+TUF|Pichau|16GB i7-13620H RTX 4050 Win (RL007W)|https://www.pichau.com.br/notebook-gamer-asus-tuf-gaming-16-pol-fhd-core-i7-13620h-16gb-ssd-512gb-rtx-4050-mecha-gray-fx607vu-rl007w
+TUF|Casas Bahia|16GB i5 RTX 5050 Linux (RV257)|https://www.casasbahia.com.br/notebook-asus-tuf-gaming-f16-fx608jhr-nvidia-rtx-5050-intel-core-i5-14a-16gb-ram-512gb-ssd-linux-16-quot-ips-led-fhd-165hz-rv257/p/1582606049
+Comparador|Buscapé|busca TUF F16 RTX 5050|https://www.buscape.com.br/busca/notebook+asus+tuf+f16+gaming+rtx+5050
+Comparador|Zoom|busca TUF F16 RTX 5050|https://www.zoom.com.br/busca/asus+tuf+gaming++f16+rtx+5050
