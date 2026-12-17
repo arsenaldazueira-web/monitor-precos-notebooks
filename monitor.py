@@ -409,7 +409,7 @@ def grafico_svg(series: dict[str, list[tuple[datetime, float]]], alvo: float | N
 def variante_curta(v: str) -> str:
     """'8GB · Core 7 240H · RTX 5050 · ANV16-I31-7300' -> '8GB · Core 7 240H · RTX 5050'"""
     partes = [p.strip() for p in v.split("·")]
-    return " · ".join(p for p in partes if p and not re.fullmatch(r"[A-Z0-9]+(-[A-Z0-9]+)+", p))
+    return " · ".join(p for p in partes if p and not re.fullmatch(r"[A-Z0-9]+(-[A-Z0-9]+)+|[A-Z]{2,}\d{2,}[A-Z0-9]*", p))
 
 
 def gerar_resumo(cfg: dict) -> None:
