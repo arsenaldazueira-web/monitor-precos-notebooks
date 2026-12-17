@@ -1,18 +1,30 @@
-== https://www.amazon.com.br/Notebook-ASUS-FX608JHR-14650HX-Windows/dp/B0
-priceAmount: []
-corePrice a-offscreen: não achei
-apex a-offscreen: []
-primeiros a-offscreen: ['R$10.999,00', 'R$7.333,32', 'R$6.896,48', 'R$6.995,20', 'R$8.499,00', 'R$7.333,32', 'R$10.999,00', 'R$6.896,48']
-vendido por: [] | disponibilidade: ['<div id="availability" class="a-section a-spacing-base a-spa']
-== https://www.amazon.com.br/Acer-Nitro-ANV16-I31-50ZU-Notebook-Gamer/dp/
-priceAmount: []
-corePrice a-offscreen: não achei
-apex a-offscreen: []
-primeiros a-offscreen: ['R$7.799,00', 'R$9.796,14', 'R$7.799,00', 'R$8.799,00', 'R$8.348,99', 'R$9.388,21', 'R$8.999,00', 'R$6.896,48']
-vendido por: [] | disponibilidade: ['<div id="availability" class="a-section a-spacing-base a-spa']
-== https://www.buscape.com.br/busca/notebook+asus+tuf+f16+gaming+rtx+5050
- - (11175.12, 'Notebook ASUS TUF Gamer F16 TU293W RTX 5050 Core i7 16GB RAM 512GB SSD', '/lead?oid=1578235583')
- - (9349.15, 'Notebook ASUS TUF Gamer F16 TU283W RTX 5050 CORE I5 16 GB RAM 512 GB S', '/lead?oid=1578367290')
- - (14079.91, 'Notebook ASUS TUF Gamer F16 TU293W RTX 5050 Core i7 16GB RAM  512GB SSD Windows 11 Home 16" LCD LED FHD  nível', '/lead?oid=1578222972')
- - (13639.91, 'Notebook ASUS TUF Gamer F16 TU283W RTX 5050 CORE I5 16 GB RAM 512 GB SSD  Windows 11 Home  16" LCD LED nível I', '/lead?oid=1578306201')
- - (6299.16, 'Notebook Gamer Asus TUF Gaming F16 Intel Core 5 210H RTX 3050 16" 16GB SSD 512GB Linux FX607VJB-RL195', '/notebook/notebook-gamer-asus-tuf-gaming-fx607vjb-rl195-intel-core-5-210h-16-16gb-ssd-512-gb-linux-geforce-rtx-3050')
+== Nitro 16GB Core 5 210H RTX 5050 Win (50ZU)
+   R$7.799,00 | classe: ['a-price'] | id antes: [] | riscado: False
+   R$9.796,14 | classe: ['a-price'] | id antes: [] | riscado: False
+   R$7.799,00 | classe: ['a-price'] | id antes: [] | riscado: False
+   R$8.799,00 | classe: ['a-price'] | id antes: [] | riscado: False
+   R$8.348,99 | classe: ['a-price'] | id antes: [] | riscado: False
+   R$9.388,21 | classe: ['a-price'] | id antes: [] | riscado: False
+  priceToPay: []
+  availability: id="availability" data-csa-c-slot-id="availability_feature_div" data-csa-c-asin="B0HGSCTS1W" data-csa-c-is-in-initial-active-row="false"> P.when("A", "load").ex
+  outOfStock id: True | add-to-cart: False | buy-now: False
+== Nitro 16GB Core 5 210H RTX 5050 Linux (56YV)
+   R$7.599,00 | classe: ['a-price aok-align-center apex-pricetopay-value'] | id antes: ['apex_with_rio_cx'] | riscado: False
+   R$ 7.599,00 | classe: ['a-price'] | id antes: ['tp_price_block_total_price_ww'] | riscado: False
+   R$ 7.599,00 | classe: ['a-price'] | id antes: ['tp-tool-tip-subtotal-price-value'] | riscado: False
+   R$7.599,00 | classe: ['a-price'] | id antes: ['aod-ingress-link'] | riscado: False
+     | classe: ['a-price aok-align-center reinventPricePriceToPayMargin priceToPay apex-pricetopay-value'] | id antes: [] | riscado: False
+   R$9.999,00 | classe: ['a-price a-text-price apex-basisprice-value'] | id antes: [] | riscado: True
+  priceToPay: [' ']
+  availability: id="availability" class="a-section a-spacing-base a-spacing-top-micro }"> Em estoque {"isInternal":false,"showInsightsHub":false,"isRobot":false,"showFaceout":t
+  outOfStock id: False | add-to-cart: True | buy-now: True
+== TUF 16GB i7-14650HX RTX 5050 Win (RV016W)
+   R$10.999,00 | classe: ['a-price'] | id antes: [] | riscado: False
+   R$7.333,32 | classe: ['a-price'] | id antes: [] | riscado: False
+   R$6.896,48 | classe: ['a-price'] | id antes: [] | riscado: False
+   R$6.995,20 | classe: ['a-price'] | id antes: [] | riscado: False
+   R$8.499,00 | classe: ['a-price'] | id antes: [] | riscado: False
+   R$7.333,32 | classe: ['a-price'] | id antes: [] | riscado: False
+  priceToPay: []
+  availability: id="availability" data-csa-c-slot-id="availability_feature_div" data-csa-c-asin="B0FM1F4C6C" data-csa-c-is-in-initial-active-row="false"> P.when("A", "load").ex
+  outOfStock id: True | add-to-cart: False | buy-now: False
