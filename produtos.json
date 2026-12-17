@@ -90,7 +90,9 @@
         {
           "loja": "Casas Bahia",
           "variante": "16GB · Core i5 14ª · RTX 5050 · Linux · FX608JHR",
-          "url": "https://www.casasbahia.com.br/notebook-asus-tuf-gaming-f16-fx608jhr-nvidia-rtx-5050-intel-core-i5-14a-16gb-ram-512gb-ssd-linux-16-quot-ips-led-fhd-165hz-rv257/p/1582606049"
+          "url": "https://www.casasbahia.com.br/notebook-asus-tuf-gaming-f16-fx608jhr-nvidia-rtx-5050-intel-core-i5-14a-16gb-ram-512gb-ssd-linux-16-quot-ips-led-fhd-165hz-rv257/p/1582606049",
+          "ativo": false,
+          "obs": "a Casas Bahia bloqueia os servidores do GitHub (HTTP 403); use --manual ou rode no PC"
         }
       ]
     }
