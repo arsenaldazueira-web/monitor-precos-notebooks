@@ -135,12 +135,13 @@ def _precos_meta(texto: str) -> list[float]:
 
 
 def _precos_amazon(texto: str) -> list[float]:
-    achados = []
-    for m in re.findall(r'class="a-offscreen">\s*R\$(?:&nbsp;|\s)*([\d.,]+)', texto):
-        n = para_numero(m)
-        if n:
-            achados.append(n)
-    return achados[:3]  # os primeiros são o preço principal do produto
+    """Só o preço principal. A página da Amazon tem dezenas de outros preços
+    (outros produtos em carrossel, outros vendedores), e eles podem ser menores."""
+    # O preço a pagar vem marcado com "priceToPay". O preço riscado ("De:") e os de outros produtos, não.
+    for m in re.finditer(r'class="[^"]*(?:apex-pricetopay-value|priceToPay)[^"]*"[^>]*>\s*<span class="a-offscreen">\s*R\$(?:&nbsp;|\s)*([\d.,]+)', texto):
+        if para_numero(m.group(1)):
+            return [para_numero(m.group(1))]
+    return []  # sem preço a pagar marcado: a página não está vendendo o produto (esta_esgotado detecta)
 
 
 def _precos_json_embutido(texto: str) -> list[float]:
@@ -170,6 +171,8 @@ def esta_esgotado(texto: str) -> bool:
     um preço que você não consegue pagar."""
     if re.search(r'"availability"\s*:\s*"[^"]*(OutOfStock|SoldOut|Discontinued)', texto, re.I):
         return True
+    if re.search(r'id="outOfStock"|id="availability"[^>]*>\s*<span[^>]*>\s*(Não disponível|Indisponível)', texto, re.I):
+        return True  # Amazon
     if re.search(r'(?:product:availability|itemprop=["\']availability)[^>]*content=["\'][^"\']*(out ?of ?stock|oos|OutOfStock|SoldOut)', texto, re.I):
         return True
     return False
@@ -300,7 +303,8 @@ def verificar(cfg: dict) -> None:
                 pagina = baixar(link["url"])
                 preco, fonte = extrair_preco(pagina, minimo, maximo)
                 if esta_esgotado(pagina):
-                    linha["status"] = "esgotado" + (f" (página mostra {brl(preco)})" if preco else "")
+                    confiavel = preco and fonte != "texto da página"  # no texto solto pode ser preço de outro produto
+                    linha["status"] = "esgotado" + (f" (página mostra {brl(preco)})" if confiavel else "")
                     preco = None
                 else:
                     linha["status"] = "ok" if preco else "sem preço (página mudou?)"

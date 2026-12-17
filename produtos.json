@@ -31,13 +31,28 @@
         },
         {
           "loja": "Amazon",
-          "variante": "cole aqui o link da Amazon",
-          "url": ""
+          "variante": "16GB · Core 5 210H · RTX 5050 · Linux · ANV16-I31-56YV",
+          "url": "https://www.amazon.com.br/Acer-Notebook-ANV16-I31-56YV-NVIDIA-GeForce/dp/B0HP3VN4NW"
         },
         {
-          "loja": "Mercado Livre",
-          "variante": "cole aqui o link do Mercado Livre",
-          "url": ""
+          "loja": "Amazon",
+          "variante": "16GB · Core 5 210H · RTX 5050 · ANV16-I31-50ZU",
+          "url": "https://www.amazon.com.br/Acer-Nitro-ANV16-I31-50ZU-Notebook-Gamer/dp/B0HGSCTS1W"
+        },
+        {
+          "loja": "Fast Shop",
+          "variante": "8GB · Core 5 210H · RTX 5050 · ANV16-I31-59MF",
+          "url": "https://site.fastshop.com.br/notebook-gamer-acer-nitro-v16-anv16-i31-59mf-intel%C2%AE-core%E2%84%A2-5-210h-8gb-ram-512gb-ssd-rtx5050-windows-11-home-16--192163/p?skuId=202643"
+        },
+        {
+          "loja": "Fast Shop",
+          "variante": "16GB · Core 5 210H · RTX 5050 · ANV16-I31-50ZU",
+          "url": "https://site.fastshop.com.br/notebook-gamer-acer-nitro-v16-anv16-i31-50zu-intel%C2%AE-core%E2%84%A2-5-210h-16gb-ram-512gb-ssd-rtx5050-windows-11-home-16--192174/p?skuId=202654"
+        },
+        {
+          "loja": "Loja Acer",
+          "variante": "16GB · Core 5 210H · RTX 5050 · ANV16-I31-50ZU",
+          "url": "https://br-store.acer.com/notebook-acer-anv16-i31-50zu--c5210h--16gb--512gb-ssd--rtx-5050--wnhpsl64bvca--black--lcd-16-nh-u7jal-003/p"
         }
       ],
       "curto": "Nitro V16"
@@ -94,9 +109,20 @@
           "url": "https://www.casasbahia.com.br/notebook-asus-tuf-gaming-f16-fx608jhr-nvidia-rtx-5050-intel-core-i5-14a-16gb-ram-512gb-ssd-linux-16-quot-ips-led-fhd-165hz-rv257/p/1582606049",
           "ativo": false,
           "obs": "a Casas Bahia bloqueia os servidores do GitHub (HTTP 403); use --manual ou rode no PC"
+        },
+        {
+          "loja": "Amazon",
+          "variante": "16GB · Core i7-14650HX · RTX 5050 · Windows · FX608JHR-RV016W",
+          "url": "https://www.amazon.com.br/Notebook-ASUS-FX608JHR-14650HX-Windows/dp/B0FM1F4C6C"
+        },
+        {
+          "loja": "Loja Asus",
+          "variante": "8GB · Core i7-14650HX · RTX 5050 · Linux · FX608JHR-RV019",
+          "url": "https://br.store.asus.com/notebook-asus-tuf-gaming-f16-fx608jhr-rv019-jaeger-gray-nac.html"
         }
       ],
       "curto": "TUF F16"
     }
-  ]
+  ],
+  "observacao": "Lojas testadas a partir do GitHub em 17/12/2026. Funcionam: Kabum, Amazon, Fast Shop, Loja Acer, Loja Asus. Bloqueiam: Magazine Luiza, Pichau, Casas Bahia. Buscapé e Zoom misturam outros modelos na busca, por isso não entram."
 }
