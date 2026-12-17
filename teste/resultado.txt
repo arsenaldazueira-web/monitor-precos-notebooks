@@ -1,14 +1,7 @@
-Nitro | Amazon | 16GB Core 5 210H RTX 5050 Win (50ZU) | OK | R$ 7.799,00 | fonte: amazon | esgotado: False | 917753 bytes | título: Acer Nitro V16 ANV16-I31-50ZU Notebook Gamer RTX 5050 : Amazon.com.br: Computadores e Info
-Nitro | Amazon | 16GB Core 5 210H RTX 5050 Linux (56YV) | OK | R$ 7.599,00 | fonte: amazon | esgotado: False | 1133036 bytes | título: Acer Notebook Gamer Nitro V16 ANV16-I31-56YV, Intel Core 5 210H, NVIDIA GeForce RTX 5050 8
+Nitro | Amazon | 16GB Core 5 210H RTX 5050 Win (50ZU) | OK | R$ 7.799,00 | fonte: amazon | esgotado: True | 925378 bytes | título: Acer Nitro V16 ANV16-I31-50ZU Notebook Gamer RTX 5050 : Amazon.com.br: Computadores e Info
+Nitro | Amazon | 16GB Core 5 210H RTX 5050 Linux (56YV) | OK | R$ 9.999,00 | fonte: amazon | esgotado: False | 1211865 bytes | título: Acer Notebook Gamer Nitro V16 ANV16-I31-56YV, Intel Core 5 210H, NVIDIA GeForce RTX 5050 8
 Nitro | Fast Shop | 8GB Core 5 210H RTX 5050 (59MF) | OK | R$ 9.113,07 | fonte: dados estruturados | esgotado: True | 563095 bytes | título: Notebook Gamer Acer Nitro V16 ANV16-I31-59MF Intel® Core™ 5 210H 8GB RAM 512GB SSD RTX5050
 Nitro | Fast Shop | 16GB Core 5 210H RTX 5050 (50ZU) | OK | R$ 10.229,07 | fonte: dados estruturados | esgotado: True | 550632 bytes | título: Notebook Gamer Acer Nitro V16 ANV16-I31-50ZU Intel® Core™ 5 210H 16GB RAM 512GB SSD RTX505
 Nitro | Loja Acer | 16GB Core 5 210H RTX 5050 (50ZU) | OK | R$ 9.499,00 | fonte: dados estruturados | esgotado: False | 2002239 bytes | título: Notebook Gamer Acer Nitro V16 ANV16-I31-50ZU Core 5 RTX 5050 | Acer
-TUF | Magalu | 16GB i7-14650HX RTX 5050 Win (RV016W) | FALHOU | o site respondeu HTTP 403 (provável bloqueio anti-robô)
-TUF | Magalu | 16GB Core 5 210H RTX 4050 Win (RL053W) | FALHOU | o site respondeu HTTP 403 (provável bloqueio anti-robô)
-TUF | Magalu | 16GB i7-13620H RTX 4050 Win (RL007W) | FALHOU | o site respondeu HTTP 403 (provável bloqueio anti-robô)
-TUF | Amazon | 16GB i7-14650HX RTX 5050 Win (RV016W) | OK | R$ 6.896,48 | fonte: amazon | esgotado: False | 1111702 bytes | título: Notebook ASUS TUF Gaming F16 FX608JHR NVIDIA RTX 5050 Intel Core i7 14650HX 16GB Ram 512GB
+TUF | Amazon | 16GB i7-14650HX RTX 5050 Win (RV016W) | OK | R$ 10.999,00 | fonte: amazon | esgotado: True | 1041066 bytes | título: Notebook ASUS TUF Gaming F16 FX608JHR NVIDIA RTX 5050 Intel Core i7 14650HX 16GB Ram 512GB
 TUF | Loja Asus | 8GB i7-14650HX RTX 5050 Linux (RV019) | OK | R$ 12.999,00 | fonte: meta tags | esgotado: True | 196157 bytes | título: Loja ASUS - Notebook ASUS TUF Gaming F16, Intel Core i7 14a geração, NVIDIA RTX™ 5050, 8GB
-TUF | Pichau | 16GB i7-13620H RTX 4050 Win (RL007W) | FALHOU | o site respondeu HTTP 403 (provável bloqueio anti-robô)
-TUF | Casas Bahia | 16GB i5 RTX 5050 Linux (RV257) | FALHOU | o site respondeu HTTP 403 (provável bloqueio anti-robô)
-Comparador | Buscapé | busca TUF F16 RTX 5050 | OK | R$ 6.299,16 | fonte: texto da página | esgotado: False | 554042 bytes | título: Notebook asus tuf f16 gaming rtx 5050 com menor preço é no Buscapé
-Comparador | Zoom | busca TUF F16 RTX 5050 | OK | R$ 6.299,16 | fonte: texto da página | esgotado: False | 374363 bytes | título: Asus tuf gaming f16 rtx 5050 com o menor preço | Zoom
