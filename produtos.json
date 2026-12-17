@@ -39,7 +39,8 @@
           "variante": "cole aqui o link do Mercado Livre",
           "url": ""
         }
-      ]
+      ],
+      "curto": "Nitro V16"
     },
     {
       "nome": "Asus TUF Gaming F16 (RTX 4050 / 5050 / 5060)",
@@ -94,7 +95,8 @@
           "ativo": false,
           "obs": "a Casas Bahia bloqueia os servidores do GitHub (HTTP 403); use --manual ou rode no PC"
         }
-      ]
+      ],
+      "curto": "TUF F16"
     }
   ]
 }

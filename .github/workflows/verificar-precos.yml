@@ -41,7 +41,7 @@ jobs:
         run: |
           git config user.name "monitor-de-precos"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add historico.csv relatorio.html docs/index.html
+          git add historico.csv relatorio.html docs/index.html docs/resumo.json
           git diff --cached --quiet && exit 0
           git commit -m "Preços de $(date '+%d/%m/%Y %H:%M')"
           git push

@@ -406,7 +406,51 @@ def grafico_svg(series: dict[str, list[tuple[datetime, float]]], alvo: float | N
     return "".join(partes) + f'<div class="legenda">{legenda}</div>'
 
 
+def variante_curta(v: str) -> str:
+    """'8GB · Core 7 240H · RTX 5050 · ANV16-I31-7300' -> '8GB · Core 7 240H · RTX 5050'"""
+    partes = [p.strip() for p in v.split("·")]
+    return " · ".join(p for p in partes if p and not re.fullmatch(r"[A-Z0-9]+(-[A-Z0-9]+)+", p))
+
+
+def gerar_resumo(cfg: dict) -> None:
+    """Resumo pequeno em JSON (docs/resumo.json) que o widget do tablet lê."""
+    historico = ler_historico()
+    produtos = []
+    for prod in cfg["produtos"]:
+        nome = prod["nome"]
+        linhas = [l for l in historico if l["produto"] == nome]
+        melhor_por_vez: dict[str, float] = {}
+        for l in linhas:
+            if l["preco"] and l.get("status") in ("ok", "manual"):
+                melhor_por_vez[l["data_hora"]] = min(melhor_por_vez.get(l["data_hora"], l["preco"]), l["preco"])
+        serie = [melhor_por_vez[t] for t in sorted(melhor_por_vez)][-30:]
+        ultimas: dict[tuple, dict] = {}
+        for l in sorted(linhas, key=lambda l: l["data_hora"]):
+            if not l.get("status", "").startswith("erro"):
+                ultimas[chave(l)] = l
+        versoes = []
+        for l in ultimas.values():
+            ok = l.get("status") in ("ok", "manual") and l["preco"]
+            versoes.append({"v": variante_curta(l["variante"]), "loja": l["loja"], "preco": l["preco"] if ok else None,
+                            "esgotado": str(l.get("status", "")).startswith("esgotado"),
+                            "url": l["url"] if str(l["url"]).startswith("https://") else None})
+        versoes.sort(key=lambda x: (x["preco"] is None, x["preco"] or 0))
+        disponiveis = [x for x in versoes if x["preco"]]
+        produtos.append({
+            "nome": nome, "curto": prod.get("curto") or re.sub(r"\s*\(.*\)", "", nome),
+            "alvo": prod.get("preco_alvo"), "agora": disponiveis[0]["preco"] if disponiveis else None,
+            "melhor": disponiveis[0] if disponiveis else None,
+            "antes": serie[-2] if len(serie) > 1 else None, "inicio": max(serie) if serie else None,
+            "menor": min(serie) if serie else None, "historico": serie, "versoes": versoes,
+        })
+    ultima = max((l["data_hora"] for l in historico), default="")
+    resumo = {"at": ultima.replace(" ", "T"), "produtos": produtos}
+    (PASTA / "docs").mkdir(exist_ok=True)
+    (PASTA / "docs" / "resumo.json").write_text(json.dumps(resumo, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
+
+
 def gerar_relatorio(cfg: dict, abrir: bool = True) -> None:
+    gerar_resumo(cfg)
     historico = ler_historico()
     alvos = {p["nome"]: p.get("preco_alvo") for p in cfg["produtos"]}
     nomes = list(dict.fromkeys([p["nome"] for p in cfg["produtos"]] + [l["produto"] for l in historico]))
