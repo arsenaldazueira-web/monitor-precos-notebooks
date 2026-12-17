@@ -1,0 +1,18 @@
+== https://www.amazon.com.br/Notebook-ASUS-FX608JHR-14650HX-Windows/dp/B0
+priceAmount: []
+corePrice a-offscreen: não achei
+apex a-offscreen: []
+primeiros a-offscreen: ['R$10.999,00', 'R$7.333,32', 'R$6.896,48', 'R$6.995,20', 'R$8.499,00', 'R$7.333,32', 'R$10.999,00', 'R$6.896,48']
+vendido por: [] | disponibilidade: ['<div id="availability" class="a-section a-spacing-base a-spa']
+== https://www.amazon.com.br/Acer-Nitro-ANV16-I31-50ZU-Notebook-Gamer/dp/
+priceAmount: []
+corePrice a-offscreen: não achei
+apex a-offscreen: []
+primeiros a-offscreen: ['R$7.799,00', 'R$9.796,14', 'R$7.799,00', 'R$8.799,00', 'R$8.348,99', 'R$9.388,21', 'R$8.999,00', 'R$6.896,48']
+vendido por: [] | disponibilidade: ['<div id="availability" class="a-section a-spacing-base a-spa']
+== https://www.buscape.com.br/busca/notebook+asus+tuf+f16+gaming+rtx+5050
+ - (11175.12, 'Notebook ASUS TUF Gamer F16 TU293W RTX 5050 Core i7 16GB RAM 512GB SSD', '/lead?oid=1578235583')
+ - (9349.15, 'Notebook ASUS TUF Gamer F16 TU283W RTX 5050 CORE I5 16 GB RAM 512 GB S', '/lead?oid=1578367290')
+ - (14079.91, 'Notebook ASUS TUF Gamer F16 TU293W RTX 5050 Core i7 16GB RAM  512GB SSD Windows 11 Home 16" LCD LED FHD  nível', '/lead?oid=1578222972')
+ - (13639.91, 'Notebook ASUS TUF Gamer F16 TU283W RTX 5050 CORE I5 16 GB RAM 512 GB SSD  Windows 11 Home  16" LCD LED nível I', '/lead?oid=1578306201')
+ - (6299.16, 'Notebook Gamer Asus TUF Gaming F16 Intel Core 5 210H RTX 3050 16" 16GB SSD 512GB Linux FX607VJB-RL195', '/notebook/notebook-gamer-asus-tuf-gaming-fx607vjb-rl195-intel-core-5-210h-16-16gb-ssd-512-gb-linux-geforce-rtx-3050')
