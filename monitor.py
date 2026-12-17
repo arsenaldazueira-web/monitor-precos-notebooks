@@ -135,12 +135,18 @@ def _precos_meta(texto: str) -> list[float]:
 
 
 def _precos_amazon(texto: str) -> list[float]:
-    achados = []
-    for m in re.findall(r'class="a-offscreen">\s*R\$(?:&nbsp;|\s)*([\d.,]+)', texto):
-        n = para_numero(m)
-        if n:
-            achados.append(n)
-    return achados[:3]  # os primeiros são o preço principal do produto
+    """Só o preço principal. A página da Amazon tem dezenas de outros preços
+    (outros produtos em carrossel, outros vendedores), e eles podem ser menores."""
+    padrao = r'class="a-offscreen">\s*R\$(?:&nbsp;|\s)*([\d.,]+)'
+    for ancora in ('id="corePriceDisplay_desktop_feature_div"', 'id="corePrice_feature_div"',
+                   'id="apex_offerDisplay_desktop"', 'id="apex_desktop"'):
+        i = texto.find(ancora)
+        if i >= 0:
+            m = re.search(padrao, texto[i:i + 10000])
+            if m and para_numero(m.group(1)):
+                return [para_numero(m.group(1))]
+    m = re.search(padrao, texto)  # sem o bloco conhecido: o primeiro preço da página é o do produto
+    return [para_numero(m.group(1))] if m and para_numero(m.group(1)) else []
 
 
 def _precos_json_embutido(texto: str) -> list[float]:
@@ -170,6 +176,8 @@ def esta_esgotado(texto: str) -> bool:
     um preço que você não consegue pagar."""
     if re.search(r'"availability"\s*:\s*"[^"]*(OutOfStock|SoldOut|Discontinued)', texto, re.I):
         return True
+    if re.search(r'id="outOfStock"|id="availability"[^>]*>\s*<span[^>]*>\s*(Não disponível|Indisponível)', texto, re.I):
+        return True  # Amazon
     if re.search(r'(?:product:availability|itemprop=["\']availability)[^>]*content=["\'][^"\']*(out ?of ?stock|oos|OutOfStock|SoldOut)', texto, re.I):
         return True
     return False
